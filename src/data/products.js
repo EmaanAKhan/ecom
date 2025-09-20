@@ -1,0 +1,66 @@
+const products = [
+  {
+    id: 1,
+    title: "Wireless Headphones",
+    description: "High quality wireless headphones with noise cancellation.",
+    price: "Rs. 5,999",
+    image: "https://audionic.co/wp-content/uploads/2023/07/BlueBeats-1.jpg",
+  },
+  {
+    id: 2,
+    title: "Bluetooth Speaker",
+    description: "Portable Bluetooth speaker with deep bass.",
+    price: "Rs. 3,499",
+    image: "https://audionic.co/wp-content/uploads/2023/07/MEGA-1.jpg",
+  },
+  {
+    id: 3,
+    name: "Aurora Gaming Laptop",
+    price: 2999,
+    description: "Ultra-thin luxury laptop with RGB magic keyboard.",
+    category: "Electronics",
+    img: "https://images.unsplash.com/photo-1517336714731-489689fd1ca8",
+  },
+  {
+    id: 4,
+    name: "Vintage Leather Jacket",
+    price: 799,
+    description: "Premium leather jacket for Gen Z aesthetics.",
+    category: "Clothing",
+    img: "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f",
+  },
+  {
+    id: 5,
+    name: "Crystal Gaming Chair",
+    price: 1499,
+    description: "Ergonomic chair with transparent luxury design.",
+    category: "Furniture",
+    img: "https://images.unsplash.com/photo-1585559605094-8db9a65d1a13",
+  },
+  {
+    id: 6,
+    name: "Holographic Sneakers",
+    price: 499,
+    description: "Stylish sneakers with hologram shine.",
+    category: "Clothing",
+    img: "https://images.unsplash.com/photo-1606813902919-1e6e11472edb",
+  },
+  {
+    id: 7,
+    name: "Smart Glass Desk",
+    price: 2200,
+    description: "Futuristic desk with wireless charging surface.",
+    category: "Furniture",
+    img: "https://images.unsplash.com/photo-1628744447670-28a741b93d7e",
+  },
+  {
+    id: 8,
+    name: "Noise-Canceling Headphones",
+    price: 899,
+    description: "Immersive headphones with crystal clear sound.",
+    category: "Electronics",
+    img: "https://images.unsplash.com/photo-1583225430392-27f1771d31d2",
+  },
+];
+
+export default products;
